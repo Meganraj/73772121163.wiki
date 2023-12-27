@@ -36,6 +36,10 @@ e.	Area of Interest:
 ![jenkin down](https://github.com/Meganraj/73772121163/assets/117710271/1081d07d-7b7b-4a28-88d9-8433f2aa3fb1)
 ### 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
 ### 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
+![jenkin config](https://github.com/Meganraj/73772121163/assets/117710271/48941a4c-9393-4684-9a46-7160b052055c)
+![jenkin login](https://github.com/Meganraj/73772121163/assets/117710271/cda5a00f-6410-48b1-90f5-774870790add)
+![jenkin login 1](https://github.com/Meganraj/73772121163/assets/117710271/22920c0a-6974-4c2f-8369-97694bdfb10a)
+
 
 
 
