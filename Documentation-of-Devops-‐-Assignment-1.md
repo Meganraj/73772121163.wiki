@@ -53,6 +53,10 @@ e.	Area of Interest:
 ### 3.	Test the app locally and take the screenshot 
 ![react app sc](https://github.com/Meganraj/73772121163/assets/117710271/588eb7ec-0bd6-4a16-9951-89a17abcb576)
 ### 4.	Deploy the same app in Github Pages 
+### Q5: Deploy the app in Github Pages via Jenkins 9M
+1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 3M
+2.	Automate the deployment of above created code in this job. The job should be successfully executed 
+![react app sc](https://github.com/Meganraj/73772121163/assets/117710271/588eb7ec-0bd6-4a16-9951-89a17abcb576)
 ![git react](https://github.com/Meganraj/73772121163/assets/117710271/50e2fc57-c74d-4566-9b6d-d90bc919c9f0)
 
 
