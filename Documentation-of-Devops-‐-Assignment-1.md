@@ -12,5 +12,8 @@ b.	Type: VirtualBox (VDI) 64bit
 ![73772121163_Ubuntu](https://github.com/Meganraj/73772121163/assets/117710271/8cd5b004-b61b-4e98-b5e9-c3de055a375c)
 ## Q2: Git + GitHub 
 ### 1.	Install Git in the Ubuntu VM and take the screenshot of git version that you have installed
+![git version](https://github.com/Meganraj/73772121163/assets/117710271/d44a62c2-8adc-44b1-8d20-04f1a9805973)
+### 2.	Create GitHub account with personal mail ID
+
 
 
