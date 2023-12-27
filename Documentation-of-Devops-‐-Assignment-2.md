@@ -11,6 +11,7 @@ c.	Install the package called tree
 ### 1.	Download and install Docker in the Ubuntu VM 
 ![docker ins](https://github.com/Meganraj/73772121163/assets/117710271/d247235f-a865-4d10-9988-a249c08a5fb5)
 ## 2.	Create an account in DockerHub with the personal email ID 
+![docker prof](https://github.com/Meganraj/73772121163/assets/117710271/050f5ea3-32a7-41be-a4aa-c29d09a0a9d4)
 3.	Do the following things in the Docker: 
 a.	Pull the image called alpine
 b.	Tag the alpine image with your register_number
