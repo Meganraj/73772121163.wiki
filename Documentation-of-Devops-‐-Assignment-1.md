@@ -42,6 +42,7 @@ e.	Area of Interest:
 ![jenkin code](https://github.com/Meganraj/73772121163/assets/117710271/af73a343-bf95-4d63-a8f0-304f275566b4)
 ## Q4:Create react app 
 ### 1.	Create a basic react app 
+![REACT VER](https://github.com/Meganraj/73772121163/assets/117710271/9ef5c380-0a7e-4fe7-890a-970f3117d530)
 
 ### 2.	Edit the app to display the below mentioned details
 a.	Name:
