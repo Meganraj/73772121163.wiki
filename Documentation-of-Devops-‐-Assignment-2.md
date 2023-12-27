@@ -32,8 +32,12 @@ c.	Push the new image to the dockerhub
 ![prolocalhost](https://github.com/Meganraj/73772121163/assets/117710271/b24be7d7-4cc0-4a15-afc2-ee156eaa3517)
 ## Q4: Grafana 
 ### 1.	Download and install Grafana in the Ubuntu VM 
+![graf0](https://github.com/Meganraj/73772121163/assets/117710271/43c9a267-2f21-4ff9-8bcd-a9adc5653388)
+![graf00](https://github.com/Meganraj/73772121163/assets/117710271/c429d3ec-fcd0-48b0-87f0-aa9439f29b0a)
 ### 2.	Configure Prometheus as a data source in Grafana. 
 ### 3.	Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+![graf1](https://github.com/Meganraj/73772121163/assets/117710271/b458dc69-03f9-4a03-b59a-e3915b005c10)
+![graf11](https://github.com/Meganraj/73772121163/assets/117710271/cf927b46-fb52-4e05-ad74-8d575e5a1c90)
 
 
 
