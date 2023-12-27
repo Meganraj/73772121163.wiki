@@ -9,8 +9,12 @@ c.	Install the package called tree
 ### 3.	Commit the Ansible playbook to GitHub repo
 ## Q2: Containerization and Orchestration | Docker 
 ### 1.	Download and install Docker in the Ubuntu VM 
+![docker ins](https://github.com/Meganraj/73772121163/assets/117710271/d247235f-a865-4d10-9988-a249c08a5fb5)
 ## 2.	Create an account in DockerHub with the personal email ID 
 3.	Do the following things in the Docker: 
 a.	Pull the image called alpine
 b.	Tag the alpine image with your register_number
 c.	Push the new image to the dockerhub
+![docker](https://github.com/Meganraj/73772121163/assets/117710271/34d3e1d1-bec8-486f-8a98-0a4d72e5d941)
+![docker 1](https://github.com/Meganraj/73772121163/assets/117710271/356b6415-aeee-4dd4-b675-eabf78a8965e)
+
