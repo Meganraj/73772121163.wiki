@@ -23,6 +23,12 @@ b.	Department:
 c.	Year:
 d.	Register Number:
 e.	Area of Interest:
+![git file](https://github.com/Meganraj/73772121163/assets/117710271/f446bb3f-c98c-40e4-8c9f-6692d2c42bc2)
+
+### 5.	Add the file to the staging area. 1M
+### 6.	Commit the file to the repo. 1M
+### 7.	Push the file to the remote repo. 
+
 
 
 
