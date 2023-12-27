@@ -53,6 +53,8 @@ e.	Area of Interest:
 ### 3.	Test the app locally and take the screenshot 
 ![react app sc](https://github.com/Meganraj/73772121163/assets/117710271/588eb7ec-0bd6-4a16-9951-89a17abcb576)
 ### 4.	Deploy the same app in Github Pages 
+![git react](https://github.com/Meganraj/73772121163/assets/117710271/50e2fc57-c74d-4566-9b6d-d90bc919c9f0)
+
 
 
 
