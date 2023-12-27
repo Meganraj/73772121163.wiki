@@ -31,6 +31,13 @@ e.	Area of Interest:
 ![gitfile](https://github.com/Meganraj/73772121163/assets/117710271/2cd7990f-35fb-48c8-871f-278a047dd9a8)
 ![git file pushed](https://github.com/Meganraj/73772121163/assets/117710271/f6626a16-5b56-40d3-b77f-fbc8aade2b17)
 ![git file pushed code](https://github.com/Meganraj/73772121163/assets/117710271/fdc197c7-3532-47af-b086-5f08e264bb65)
+## Q3: Jenkins 
+### 1.	Download and install Jenkins in the Ubuntu VM 
+
+### 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
+### 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
+### 4.	Add the screenshot for each step in GitHub Wiki with the topics and commands.
+
 
 
 
