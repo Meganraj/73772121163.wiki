@@ -1,5 +1,6 @@
 ## Q1 Configuration Management | Ansible 
 ### 1.	Download and install Ansible in the Ubuntu VM 
+![Ansi install](https://github.com/Meganraj/73772121163/assets/117710271/a81419e7-2a55-484e-b041-dc1ef61caa75)
 ### 2.	Write a playbook to perform the below mentioned things: 
 a.	Create a file named Registration_Number.txt 
 b.	Create a file named Registration_Number
