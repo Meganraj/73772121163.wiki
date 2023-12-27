@@ -18,4 +18,11 @@ b.	Tag the alpine image with your register_number
 c.	Push the new image to the dockerhub
 ![docker](https://github.com/Meganraj/73772121163/assets/117710271/34d3e1d1-bec8-486f-8a98-0a4d72e5d941)
 ![docker 1](https://github.com/Meganraj/73772121163/assets/117710271/356b6415-aeee-4dd4-b675-eabf78a8965e)
+## Prometheus 
+## 1.	Download and install Prometheus in the Ubuntu VM 
+2.	Configure Prometheus to scrape basic metrics from the machine itself. 
+3.	Confirm that Prometheus is up and running by accessing its web interface 
+4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
+
+
 
