@@ -15,6 +15,16 @@ b.	Type: VirtualBox (VDI) 64bit
 ![git version](https://github.com/Meganraj/73772121163/assets/117710271/d44a62c2-8adc-44b1-8d20-04f1a9805973)
 ### 2.	Create GitHub account with personal mail ID
 ![github profile](https://github.com/Meganraj/73772121163/assets/117710271/aff5f5e4-2ca0-4a2c-8020-714732e36e75)
+### 3.	Create a remote repo in Github account with the name as register_number. 
+![guthub repo](https://github.com/Meganraj/73772121163/assets/117710271/bfe45fb7-4824-4292-a8e3-3275aa0cb0e0)
+### 4.	Create a file with in the format register_number.txt: 1M
+a.	Name:
+b.	Department:
+c.	Year:
+d.	Register Number:
+e.	Area of Interest:
+
+
 
 
 
