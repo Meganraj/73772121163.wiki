@@ -20,9 +20,17 @@ c.	Push the new image to the dockerhub
 ![docker 1](https://github.com/Meganraj/73772121163/assets/117710271/356b6415-aeee-4dd4-b675-eabf78a8965e)
 ## Prometheus 
 ## 1.	Download and install Prometheus in the Ubuntu VM 
-2.	Configure Prometheus to scrape basic metrics from the machine itself. 
-3.	Confirm that Prometheus is up and running by accessing its web interface 
-4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
+![pro1](https://github.com/Meganraj/73772121163/assets/117710271/2389dbd8-2fc7-4059-8ce4-fe98d374ea58)
+![pro2](https://github.com/Meganraj/73772121163/assets/117710271/cc88f5ab-3c69-414d-ba6d-92a83bfbd815)
+![prolocalhost](https://github.com/Meganraj/73772121163/assets/117710271/b24be7d7-4cc0-4a15-afc2-ee156eaa3517)
+![prom](https://github.com/Meganraj/73772121163/assets/117710271/6c78d93e-f3f8-4be3-b584-21a5ae04b22b)
+### 2.	Configure Prometheus to scrape basic metrics from the machine itself. 
+### 3.	Confirm that Prometheus is up and running by accessing its web interface 
+### 4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
+![pro2](https://github.com/Meganraj/73772121163/assets/117710271/cc88f5ab-3c69-414d-ba6d-92a83bfbd815)
+![prom](https://github.com/Meganraj/73772121163/assets/117710271/6c78d93e-f3f8-4be3-b584-21a5ae04b22b)
+![prolocalhost](https://github.com/Meganraj/73772121163/assets/117710271/b24be7d7-4cc0-4a15-afc2-ee156eaa3517)
+
 
 
 
